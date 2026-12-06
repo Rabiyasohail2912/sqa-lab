@@ -16,14 +16,14 @@ try:
     first_name = wait.until(
         EC.visibility_of_element_located((By.ID, "firstName"))
     )
-    first_name.send_keys("Abdul")
+    first_name.send_keys("Rabiya")
 
     # Enter last name
-    driver.find_element(By.ID, "lastName").send_keys("Qadir")
+    driver.find_element(By.ID, "lastName").send_keys("Sohail")
 
     # Enter email
     driver.find_element(By.ID, "userEmail").send_keys(
-        "abdul.test@example.com"
+        "rabiya.test@example.com"
     )
 
     # Select gender using its label
@@ -32,7 +32,7 @@ try:
     ).click()
 
     # Enter mobile number
-    driver.find_element(By.ID, "userNumber").send_keys("03001234567")
+    driver.find_element(By.ID, "userNumber").send_keys("030012322334")
 
     # Verify entered values
     print("First Name:", first_name.get_attribute("value"))
